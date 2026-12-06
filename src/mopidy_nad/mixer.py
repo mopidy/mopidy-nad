@@ -16,7 +16,6 @@ class NadMixer(pykka.ThreadingActor, mixer.Mixer):
 
     _device: serial.Serial
 
-    @override
     def __init__(self, config: dict[str, dict[str, Any]]) -> None:
         super().__init__(config)
 
